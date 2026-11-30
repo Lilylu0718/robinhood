@@ -33,3 +33,6 @@
 
 ## 持仓
 - 0.559763 股，均价 $493.07；核心股，低点买、永不卖、不止损。
+
+## 2026-11-30 更正
+- "OpenAI API 仍独家在 Azure"表述过宽：2026-04-27 改约后微软对 OpenAI 授权为非独家，只保留无状态（stateless）API 的 Azure 独家；OpenAI 扩大 AWS 合约约 $1000 亿并在 Bedrock 合作 stateful runtime（MS 官方博客/TechCrunch 04-27）。AWS re:Invent 推 Quick 办公套件对标 M365。轻微负面，未触证伪，线 450 不变。
