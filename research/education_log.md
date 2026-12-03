@@ -12,6 +12,7 @@
 - WDAY（Workday，简要完整介绍）— 2026-11-24 — 日报（素材 research/intros/WDAY.md）
 - MELI（美客多，完整介绍）、INTU/CAT/CRWD（候选，简要介绍）— 2026-11-27 — 周报（素材 research/intros/MELI.md）
 - Marvell（MRVL，完整介绍）— 2026-12-02 — 日报（素材 research/intros/MRVL.md）
+- Strategy（MSTR，简要完整介绍）、Braze（BRZE，简要完整介绍）— 2026-12-03 — 日报（素材 research/intros/MSTR.md、BRAZE.md）
 - 之后新入池或新闻里第一次出现的重要公司（如 三星、Marvell、闪迪）仍需单独介绍。
 
 ## 已讲知识点（📚 一周内不重复，可以逐步深入）
