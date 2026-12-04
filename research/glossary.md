@@ -169,3 +169,11 @@
 - **Form 12b-25** — 就是 NT 10-Q/NT 10-K 的表格编号；季报可自动再宽限 5 个日历日，年报 15 天。
 - **Counterparty / Customer concentration（交易对手风险 / 客户集中度）** — 收入或订单过度依赖少数客户，客户付不起钱或砍单就直接伤到供应商（OpenAI → AVGO/MSFT/ORCL 例）。
 - **Neocloud（新兴 GPU 云）** — 专门出租 GPU 算力的新型云厂商（CoreWeave、Nebius），区别于 AWS/Azure/GCP 三大综合云。
+- **TWR / 时间加权收益率** — Time-Weighted Return，剔除入金/出金时点影响，衡量"管理人本身"的业绩；基金业绩排名用它。（2026-12-04）
+- **MWR / 资金加权收益率** — Money-Weighted Return（≈IRR 内部收益率），把"什么时候投了多少钱"也算进去，衡量投资者实际赚了多少。（2026-12-04）
+- **CGM / 连续血糖监测** — Continuous Glucose Monitoring，贴在皮肤上实时测血糖的设备（雅培 FreeStyle Libre、德康 Dexcom）。（2026-12-04）
+- **CMS / 美国联邦医保与医助服务中心** — Centers for Medicare & Medicaid Services，决定 Medicare 报销范围，直接影响医疗器械/保险公司收入。（2026-12-04）
+- **NEC / 坏死性小肠结肠炎** — Necrotizing Enterocolitis，早产儿肠道疾病；雅培/美赞臣早产儿配方奶相关诉讼的核心。（2026-12-04）
+- **ASC 450 / 或有事项会计准则** — 美国会计准则里关于诉讼等"可能发生的损失"何时计提、何时只披露的规定（"很可能且能估计"才计提）。（2026-12-04）
+- **Selic** — 巴西央行的基准利率（现 13.75%），由货币政策委员会 Copom 决定。（2026-12-04）
+- **因子暴露 / Factor exposure** — 组合对某个共同驱动力（如利率、AI 资本开支、美元）的敏感度；多只股票若暴露于同一因子，看似分散、实际是一个赌注。（2026-12-04）
