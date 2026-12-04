@@ -166,3 +166,6 @@
 - **初请 / Initial Jobless Claims** — 每周首次申请失业救济人数，最高频的劳动力数据；续请（Continuing Claims）= 仍在领救济的人数。（2026-12-03）
 - **非农 / NFP** — Nonfarm Payrolls，美国劳工部每月第一个周五公布的非农业新增就业人数，配合失业率、时薪一起看。（2026-12-03）
 - **Challenger 裁员报告** — 咨询公司 Challenger, Gray & Christmas 每月统计的企业公开宣布的裁员计划数，是"宣布"不是"实际失业"。（2026-12-03）
+- **Form 12b-25** — 就是 NT 10-Q/NT 10-K 的表格编号；季报可自动再宽限 5 个日历日，年报 15 天。
+- **Counterparty / Customer concentration（交易对手风险 / 客户集中度）** — 收入或订单过度依赖少数客户，客户付不起钱或砍单就直接伤到供应商（OpenAI → AVGO/MSFT/ORCL 例）。
+- **Neocloud（新兴 GPU 云）** — 专门出租 GPU 算力的新型云厂商（CoreWeave、Nebius），区别于 AWS/Azure/GCP 三大综合云。
