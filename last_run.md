@@ -1,21 +1,21 @@
-# robinhood-bot 运行 2026-12-07 18:47
+# robinhood-bot 运行 2026-12-07 19:47
 
-DRY_RUN=False | 账户 414480244 | 总值 $2790.67 | 当日 -0.95%
+DRY_RUN=False | 账户 414480244 | 总值 $2779.97 | 当日 -1.33%
 
-- · **GOOGL HOLD** — 核心长期持有（浮盈 +1.9%，不卖）| 收盘 289.58 | 距20日高 -3.5% | RSI 48 | MA20 285.52
-- · **AAPL HOLD** — 未持仓，不抄（回撤未到 8%、RSI 未到 40）| 收盘 348.44 | 距20日高 -2.8% | RSI 51 | MA20 351.47
-- · **NVDA HOLD** — 判断否决买入: Paused: NT 10-Q material weakness; 10-Q still not filed (deadline ~12-09). Semis buy freeze until 1 trading day after filing. | 原: 核心加仓: 低于成本 -30.1% 且抄底形态 | 收盘 129.84 | 距20日高 -27.3% | RSI 31 | MA20 154.24
-- · **AVGO HOLD** — 核心长期持有（浮盈 +1.6%，不卖）| 收盘 310.11 | 距20日高 -14.9% | RSI 44 | MA20 329.69
-- · **MSFT HOLD** — 判断否决买入: 10:45 PT: 452.98, day low 450.52 (13:30 ET bar, new intraday low but >446.20). Plan = 12:45 PT check only (full day holds 446.20, no new low into close, price <=459.6) then bull/bear debate for $70. Intraday drift lower keeps 'no new low into close' unconfirmed; no MSFT-specific news found. | 原: 核心加仓: 低于成本 -8.1% 且抄底形态 | 收盘 452.98 | 距20日高 -16.9% | RSI 29 | MA20 497.12
-- · **AMZN HOLD** — 核心长期持有（浮盈 +3.2%，不卖）| 收盘 255.25 | 距20日高 -5.8% | RSI 48 | MA20 259.21
-- · **META HOLD** — 核心长期持有（浮盈 +10.6%，不卖）| 收盘 652.22 | 距20日高 +0.0% | RSI 56 | MA20 622.75
-- · **MU HOLD** — 持仓等反弹（浮盈 -21.2%）| 收盘 673.32 | 距20日高 -17.0% | RSI 43 | MA20 707.84
-- · **QQQ HOLD** — 持仓等反弹（浮盈 -3.8%）| 收盘 644.21 | 距20日高 -6.7% | RSI 42 | MA20 659.17
-- · **TSM HOLD** — 未持仓，不抄（RSI 未到 40）| 收盘 342.64 | 距20日高 -17.1% | RSI 41 | MA20 368.46
-- · **NOW HOLD** — 持仓等反弹（浮盈 -7.3%）| 收盘 83.66 | 距20日高 -18.6% | RSI 24 | MA20 93.15
-- · **CRM HOLD** — 判断否决买入: Mechanical dip (-16.8%, RSI 30) but CRM is paused in buy_zones: first tranche only <=165 + 1 day stabilization + no new M&A + debate; 181.3 is 9.9% above line. Rising +0.6% today, no new company news vs 12-04 archive. A $204.79 order (100% of cash) also violates sizing plan. | 原: 抄底: 回撤 ≥ 8% 且 RSI ≤ 40 | 收盘 181.33 | 距20日高 -16.8% | RSI 30 | MA20 197.23
-- · **NFLX HOLD** — 未持仓，不抄（RSI 未到 40）| 收盘 59.38 | 距20日高 -8.0% | RSI 42 | MA20 60.46
-- · **BKNG HOLD** — 持仓等反弹（浮盈 +0.5%）| 收盘 149.00 | 距20日高 -8.9% | RSI 43 | MA20 152.61
-- · **JPM HOLD** — 判断否决买入: Mechanical dip (-9.0%, RSI 37) but 314.9 > buy line 300 (fair $295-350); CFO Barnum 12-09 + FOMC 12-09 -> no new position that day; wait for line. | 原: 抄底: 回撤 ≥ 8% 且 RSI ≤ 40 | 收盘 314.90 | 距20日高 -9.0% | RSI 37 | MA20 326.91
-- · **MELI HOLD** — 未持仓，不抄（回撤未到 8%、RSI 未到 40）| 收盘 1475.11 | 距20日高 -4.9% | RSI 42 | MA20 1473.89
-- PURR 长期持有：现价 $7.16，盈亏 -48.1%
+- · **GOOGL HOLD** — 核心长期持有（浮盈 +1.4%，不卖）| 收盘 288.39 | 距20日高 -3.9% | RSI 47 | MA20 285.46
+- · **AAPL HOLD** — 未持仓，不抄（回撤未到 8%、RSI 未到 40）| 收盘 348.19 | 距20日高 -2.9% | RSI 50 | MA20 351.46
+- · **NVDA HOLD** — 判断否决买入: Paused: NT 10-Q material weakness; EDGAR ~14:50 ET still no 10-Q (deadline ~12-09). Semis buy freeze until 1 trading day after filing. | 原: 核心加仓: 低于成本 -30.5% 且抄底形态 | 收盘 129.12 | 距20日高 -27.7% | RSI 31 | MA20 154.20
+- · **AVGO HOLD** — 核心长期持有（浮盈 +1.0%，不卖）| 收盘 308.40 | 距20日高 -15.4% | RSI 43 | MA20 329.61
+- · **MSFT HOLD** — 判断否决买入: 11:45 PT: 451.74, day low still 450.52 (13:30 ET bar) > 446.20; drifting sideways 451-453 last 90 min. Plan unchanged = 12:45 PT final check (full day holds 446.20, no new low into close, price <=459.6) then bull/bear debate for $70. No MSFT-specific news today (GuruFocus headline re OpenAI growth worries = existing theme). Nasdaq -1.8%, VIX ~23.8 (+10%) -> lessons #8 also points to last run. | 原: 核心加仓: 低于成本 -8.4% 且抄底形态 | 收盘 451.74 | 距20日高 -17.1% | RSI 28 | MA20 497.06
+- · **AMZN HOLD** — 核心长期持有（浮盈 +2.9%，不卖）| 收盘 254.45 | 距20日高 -6.1% | RSI 48 | MA20 259.17
+- · **META HOLD** — 核心长期持有（浮盈 +10.2%，不卖）| 收盘 650.19 | 距20日高 +0.0% | RSI 55 | MA20 622.65
+- · **MU HOLD** — 持仓等反弹（浮盈 -21.7%）| 收盘 668.96 | 距20日高 -17.5% | RSI 43 | MA20 707.62
+- · **QQQ HOLD** — 持仓等反弹（浮盈 -4.2%）| 收盘 641.72 | 距20日高 -7.0% | RSI 42 | MA20 659.05
+- · **TSM HOLD** — 未持仓，不抄（RSI 未到 40）| 收盘 340.51 | 距20日高 -17.6% | RSI 40 | MA20 368.35
+- · **NOW HOLD** — 持仓等反弹（浮盈 -7.8%）| 收盘 83.20 | 距20日高 -19.0% | RSI 24 | MA20 93.13
+- · **CRM HOLD** — 判断否决买入: Paused in buy_zones: first tranche only <=165 + 1-day stabilization + no new M&A + debate; 179.46 is 8.8% above line and making new intraday low 179.78 (14:00 ET bar). No CRM news today. $204.79 = 100% of cash, conflicts with MSFT/NOW reserves. | 原: 抄底: 回撤 ≥ 8% 且 RSI ≤ 40 | 收盘 179.46 | 距20日高 -17.7% | RSI 29 | MA20 197.13
+- · **NFLX HOLD** — 未持仓，不抄（RSI 未到 40）| 收盘 59.04 | 距20日高 -8.5% | RSI 41 | MA20 60.45
+- · **BKNG HOLD** — 持仓等反弹（浮盈 +0.3%）| 收盘 148.69 | 距20日高 -9.1% | RSI 42 | MA20 152.59
+- · **JPM HOLD** — 判断否决买入: 313.94 > buy line 300 (fair $295-350); CFO Barnum + FOMC 12-09 -> no new position that day. | 原: 抄底: 回撤 ≥ 8% 且 RSI ≤ 40 | 收盘 313.94 | 距20日高 -9.3% | RSI 37 | MA20 326.86
+- · **MELI HOLD** — 未持仓，不抄（回撤未到 8%、RSI 未到 40）| 收盘 1468.61 | 距20日高 -5.3% | RSI 42 | MA20 1473.57
+- PURR 长期持有：现价 $7.116，盈亏 -48.4%
