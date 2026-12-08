@@ -14,6 +14,7 @@
 - Marvell（MRVL，完整介绍）— 2026-12-02 — 日报（素材 research/intros/MRVL.md）
 - Strategy（MSTR，简要完整介绍）、Braze（BRZE，简要完整介绍）— 2026-12-03 — 日报（素材 research/intros/MSTR.md、BRAZE.md）
 - OpenAI（完整介绍）、CoreWeave（CRWV，简要介绍）— 2026-12-04 — 日报（素材 research/intros/OPENAI.md）
+- Super Micro（SMCI，简要完整介绍）— 2026-12-08 — 日报
 - Abbott（ABT，雅培，完整介绍，观察名单）— 2026-12-04 — 周报（素材 research/intros/ABT.md）
 - 之后新入池或新闻里第一次出现的重要公司（如 三星、Marvell、闪迪）仍需单独介绍。
 
@@ -85,3 +86,6 @@
 - 2026-12-07 — 内控重大缺陷（ICFR material weakness）三级分类、有无重述、"高层基调"类为何折价更大（NVDA 例）— 进阶（接 12-04 NT 10-Q）
 - 2026-12-07 — 联邦基金期货隐含概率与"已被定价"、点阵图才是意外来源（12-09 加 25bp 约 95% 例）— 入门
 - 2026-12-07 — 税负归宿：弹性决定谁承担、平台转嫁（法国 DST 例）、何时转嫁失败（巴西 Cide / MELI 例）— 入门
+- 2026-12-08 — 网络安全事件披露：SEC 8-K Item 1.05（判定重大后 4 个工作日）、暗网"兜售"声称怎么评估可信度（JPM 27 亿条例）— 入门
+- 2026-12-08 — 欧盟 DMA 守门人：量化 vs 定性认定、义务、罚款上限 10%/20%（Azure/AWS 云例）— 入门
+- 2026-12-08 — 限售股解禁（lockup expiry）：已知供给为何常被提前定价、什么时候真的砸盘（SPCX 例）— 入门

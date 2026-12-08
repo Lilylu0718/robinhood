@@ -182,3 +182,6 @@
 - Cide：巴西经济领域干预税（Contribuição de Intervenção no Domínio Econômico）
 - CSLL：巴西社会贡献净利税
 - PEC：巴西宪法修正案提案
+- DMA：Digital Markets Act，欧盟《数字市场法》；对"守门人"大平台设义务，违规罚款最高全球营收 10%（屡犯 20%）
+- Item 1.05：SEC 8-K 表格"重大网络安全事件"条目，公司判定事件重大后 4 个工作日内披露
+- Lockup / 解禁：IPO 后内部人和早期股东的限售期结束，股票可以在公开市场卖出
