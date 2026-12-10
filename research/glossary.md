@@ -188,3 +188,7 @@
 - RSU：Restricted Stock Unit，限制性股票单位；公司给员工的股权奖励，满足服务年限（归属期）后才变成真正的股票
 - CIDE：Contribuição de Intervenção no Domínio Econômico，巴西"经济领域干预税"；PL 6155/2026 拟对大型数字平台巴西总收入征 5%
 - Item 5.02：SEC 8-K 表格"董事/高管离任、任命及薪酬安排"条目，4 个工作日内披露
+- **DXY** — 美元指数，美元对欧元、日元、英镑等 6 种货币的加权汇率（欧元占约 58%）。
+- **CR（Continuing Resolution）** — 临时拨款法案，让政府按旧预算继续运转到某个日期，避免停摆。
+- **Neocloud** — 新兴 AI 算力云公司（CoreWeave、Nebius、Nscale 等），专门租 GPU 算力，通常高负债。
+- **Fallen angel（堕落天使）** — 从投资级被降到垃圾级的债券/发行人。
