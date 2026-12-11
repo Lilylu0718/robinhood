@@ -193,3 +193,6 @@
 - **CR（Continuing Resolution）** — 临时拨款法案，让政府按旧预算继续运转到某个日期，避免停摆。
 - **Neocloud** — 新兴 AI 算力云公司（CoreWeave、Nebius、Nscale 等），专门租 GPU 算力，通常高负债。
 - **Fallen angel（堕落天使）** — 从投资级被降到垃圾级的债券/发行人。
+
+- **KBW** — KBW Bank Index — KBW 银行指数，美国大型银行股走势的常用基准。
+- **cloture** — 参议院终止辩论程序投票，需 60 票，之后才能进入最终表决。
