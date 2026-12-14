@@ -198,3 +198,5 @@
 - **cloture** — 参议院终止辩论程序投票，需 60 票，之后才能进入最终表决。
 - **PBM** — Pharmacy Benefit Manager — 药品福利管理商，替雇主/保险谈药价、管处方目录、收返利（Express Scripts、CVS Caremark、OptumRx）。
 - **RVG** — Residual Value Guarantee — 残值担保，承诺租赁资产到期时价值不低于某数，差额由担保方补。
+- PSLRA — 私人证券诉讼改革法（1995），规定证券集体诉讼流程
+- D&O — 董事及高管责任险
