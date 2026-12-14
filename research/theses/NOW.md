@@ -31,3 +31,7 @@
 - 2027 EPS 4.80 → 4.79（3 个月前 5.01，被下修）；前瞻 PE 17.6x → 15.8x。
 - 旧"52 周低 81.24"已被跌穿（新低 75.48，12-11）；Investing.com 的"52 周低 81.23"报道是旧数据。RH 52 周高 175（日线收盘口径 173.5）。
 - 持仓 2.259863@90.27 → 已于 12-11 止损清仓。
+
+
+## 2026-12-14 更新（paused）
+- cRPO 证券集体诉讼 12-11 正式立案：Waldron v. ServiceNow, Inc. et al.，N.D. Cal. 5:26-cv-15840，被告公司/McDermott/Mastantuono，诉讼期 2026-07-22~10-28，10(b)/10b-5；指控新 AI 订阅档位诱导客户在 Q3 提前续约、虚增 Q3 cRPO 且未披露对 Q4 的影响；首席原告截止 2027-02-09（Justia docket；Hagens Berman/Bronstein 公告）。→ 命中 paused 触发条件。A/B 冻结，解除见 buy_zones。

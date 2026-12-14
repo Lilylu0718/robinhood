@@ -21,7 +21,7 @@
 | 火星 | 多行星文明 | 2028 底～2029 初窗口，可能只发货运；载人没有官方日期 | 无 |
 | Starlink | 覆盖全球、直连手机 | 消费用户 1,360 万+（SEC 文件，Q3 口径）；11 月新数字未查到 | 无 |
 | AI / 太空算力 | 太空数据中心（Starmind）；与 NVDA 联合设计的太空版 Vera Rubin 2027 Q4 发射 | **11-25 FCC 批准最多 100 万颗 Starmind 算力卫星**（美国首例；FCC 主席 Carr 表态支持；247wallst/TradingKey 多源）。争议：大气污染研究、GAO 质疑太空散热效率。$320 亿 GPU ABS 见上周 | **有**：太空算力获监管放行 |
-| 资本 / 治理 | Tesla 合并；回馈公众 | 两家各设特别委员会，**5 名董事已确定**：Tesla 方 Denholm/Wilson-Thompson/Hartung，SpaceX 方 Botha/Glein；顾问 Evercore 对 MS/GS；目标年底前宣布，条款未提出（FT 经 Electrek 11-24；Tesla 10-Q）。**Trump Account 赠股（11-25/26，SpaceX IR 官方）**：公司新发 1 股 A 类 + 马斯克个人配 1 股/孩子，约 $180 亿；公司部分 12 月转入，马斯克部分待 2027-06 解禁；5 年不可卖；马斯克称以后每年再送 1 股 | **有** |
+| 资本 / 治理 | Tesla 合并；回馈公众 | 两家各设特别委员会，**5 名董事已确定**：Tesla 方 Denholm/Wilson-Thompson/Hartung，SpaceX 方 Botha/Glein；顾问 Evercore 对 MS/GS；目标年底前宣布，条款未提出（FT 经 Electrek 11-24；Tesla 10-Q）。**→ 12-07 正式终止：估值谈不拢，Tesla SEC 文件披露并解散特别委员会；SPCX 当日约 -2%、TSLA 约 -10%；两家继续合作 Terafab 芯片厂（Engadget/ITV/Star-Advertiser 12-07）。****Trump Account 赠股（11-25/26，SpaceX IR 官方）**：公司新发 1 股 A 类 + 马斯克个人配 1 股/孩子，约 $180 亿；公司部分 12 月转入，马斯克部分待 2027-06 解禁；5 年不可卖；马斯克称以后每年再送 1 股 | **有** |
 
 ## 本周大事
 1. **FCC 100 万颗卫星批准（11-25）**：这是"太空算力"愿景迈出的一步，从设想走到监管放行。TradingKey 称机构对其所需 capex 反应偏负面。当天股价 +1.3%。
