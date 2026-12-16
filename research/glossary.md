@@ -200,3 +200,7 @@
 - **RVG** — Residual Value Guarantee — 残值担保，承诺租赁资产到期时价值不低于某数，差额由担保方补。
 - PSLRA — 私人证券诉讼改革法（1995），规定证券集体诉讼流程
 - D&O — 董事及高管责任险
+- **COPPA** — Children's Online Privacy Protection Act — 美国《儿童在线隐私保护法》，收集 13 岁以下儿童数据须家长同意；FTC 执法（GOOGL $10 亿和解，2026-12-16）。
+- **PIR** — Post Incident Review — 事故复盘报告（Azure 宕机后公开的根因分析）。
+- **SLA** — Service Level Agreement — 服务水平协议；云服务没达到可用率承诺时按比例退"服务抵用金"，一般不赔客户营收损失。
+- **LPDDR5X** — Low-Power Double Data Rate 5X — 低功耗内存，用于手机/基带/部分 AI 服务器（MU-苹果合作）。
