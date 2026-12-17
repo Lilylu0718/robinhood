@@ -204,3 +204,6 @@
 - **PIR** — Post Incident Review — 事故复盘报告（Azure 宕机后公开的根因分析）。
 - **SLA** — Service Level Agreement — 服务水平协议；云服务没达到可用率承诺时按比例退"服务抵用金"，一般不赔客户营收损失。
 - **LPDDR5X** — Low-Power Double Data Rate 5X — 低功耗内存，用于手机/基带/部分 AI 服务器（MU-苹果合作）。
+- **Subpoena** — 传唤令；国会委员会或法院强制证人出庭作证/提交文件，拒绝可被认定藐视国会（NVDA 法务/董事被要求出席，2026-12-17）。
+- **Hung deal** — 悬挂交易；投行包销的贷款/债券卖不出去，滞留在投行资产负债表上（NVDA 担保的 $31 亿芯片贷款银团，2026-12-17）。
+- **KBE** — SPDR S&P Bank ETF，等权重美国银行股 ETF，用作银行板块风向标。
